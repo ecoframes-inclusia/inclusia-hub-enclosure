@@ -1,0 +1,15 @@
+# Licences of the files that carry no SPDX header (https://reuse.software).
+# When more than one entry matches a file, the last one applies; an SPDX header inside a file always wins.
+version = 1
+
+# Documents and pictures: CC BY-SA 4.0
+[[annotations]]
+path = ["**/*.md", "**/*.png", "**/*.csv", "**/*.txt", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 EcoFrames non-profit organisation and contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Design files of the case: CERN-OHL-S-2.0 (the NOTICE gives the Source Location)
+[[annotations]]
+path = ["NOTICE*", "step/**", "assembly/**", "print_files/**", "drawings/**", "engraving/**"]
+SPDX-FileCopyrightText = "2026 EcoFrames non-profit organisation and contributors"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
