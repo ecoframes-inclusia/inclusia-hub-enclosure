@@ -9,6 +9,15 @@
 
 This is the metal case of the Inclusia Hub, a box that sends audio description, hearing-aid sound and subtitles to people in a cinema or theatre. It holds one Motherboard, one HALL Board, one Power Board, up to seven plug-in cards, an 8-inch touch screen and a fan. Any card fits in any slot.
 
+## This repository
+
+This repository holds the case only. The boards, their documents and the test report are in
+[inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware), the firmware in
+[inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware). Until 28 December 2026 the case was in the
+`enclosure/` folder of inclusia-hub-hardware. It moved here with its three releases, [enclosure-v1.0.0-rc.1](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/enclosure-v1.0.0-rc.1),
+[case-set-8in-v1.0.0-rc.2](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.2) and [case-set-8in-v1.0.0-rc.3](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.3); the
+files of each set are unchanged.
+
 ## Which parts you need
 
 | Your boards | Back panel | All other parts |
@@ -55,7 +64,7 @@ You need one of each, with only one of the two back panels.
 
 ## The earlier case files
 
-The case release v1.0.0-rc.1 (in the GitHub release v1.0.0-rc.1) was made for the Motherboard v1.0.0-rc.1. For the Motherboard v1.0.0-rc.2 and v1.0.0-rc.3, this set replaces every case part of that release. Don't mix parts of the two. That release keeps the earlier files and its assembly guide, which the assembly notes of this set refer to. Material and finish of the new parts are on their drawings and in their `README.md` files.
+The case release v1.0.0-rc.1 (release [enclosure-v1.0.0-rc.1](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/enclosure-v1.0.0-rc.1)) was made for the Motherboard v1.0.0-rc.1. For the Motherboard v1.0.0-rc.2 and v1.0.0-rc.3, this set replaces every case part of that release. Don't mix parts of the two. That release keeps the earlier files and its assembly guide, which the assembly notes of this set refer to. Material and finish of the new parts are on their drawings and in their `README.md` files.
 
 ## Licences
 

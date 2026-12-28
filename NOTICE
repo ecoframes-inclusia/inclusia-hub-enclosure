@@ -10,9 +10,9 @@ https://ohwr.org/cern_ohl_s_v2.txt
 Covered Source: the STEP and STL models, the drawings and the laser marking
 files (DXF, SVG) of the case parts and printed labels of this set.
 
-Source Location: https://github.com/ecoframes-inclusia/inclusia-hub-hardware
-(enclosure/; the earlier case v1.0.0-rc.1 is kept in this repository at
-tag v1.0.0-rc.1)
+Source Location: https://github.com/ecoframes-inclusia/inclusia-hub-enclosure
+(the earlier sets are kept in this repository at the tags
+enclosure-v1.0.0-rc.1 and case-set-8in-v1.0.0-rc.2)
 As this Notice specifies under section 4 of the licence, any Product made
 from this source, or from a modified version of it, must visibly and
 securely display this Source Location (or the Source Location of the

@@ -5,7 +5,7 @@
 
 **Status: release candidate.** These steps come from the 3D model. Points marked OPEN are still to be checked on a real unit.
 
-Use these notes together with the assembly guide of the case release v1.0.0-rc.1 ([ASSEMBLY_GUIDE.md](https://github.com/ecoframes-inclusia/inclusia-hub-hardware/blob/v1.0.0-rc.1/enclosure/ASSEMBLY_GUIDE.md)). Read [SAFETY_AND_MOUNTING.md](SAFETY_AND_MOUNTING.md) first. **Where the two differ, these notes count.** Its pictures show the earlier parts.
+Use these notes together with the assembly guide of the case release v1.0.0-rc.1 ([ASSEMBLY_GUIDE.md](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/blob/enclosure-v1.0.0-rc.1/ASSEMBLY_GUIDE.md)). Read [SAFETY_AND_MOUNTING.md](SAFETY_AND_MOUNTING.md) first. **Where the two differ, these notes count.** Its pictures show the earlier parts.
 
 Directions: **front** = screen side. **Left** and **right** = seen from the front. Sizes are in millimetres.
 

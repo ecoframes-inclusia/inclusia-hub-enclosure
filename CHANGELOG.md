@@ -3,6 +3,11 @@
 
 # Changelog
 
+## Unreleased
+
+- The case moved from the `enclosure/` folder of [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) to this
+  repository, with its three releases. The files of each set are unchanged; the NOTICE gives the new Source Location.
+
 ## Set v1.0.0-rc.3 (release candidate)
 
 Only the front panel and one bonding lead differ from set v1.0.0-rc.2. All other parts are the same files.
