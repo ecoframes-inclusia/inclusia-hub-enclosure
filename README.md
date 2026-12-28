@@ -29,26 +29,52 @@ The parts were drawn for Motherboard v1.0.0-rc.2. In v1.0.0-rc.3 only small part
 
 ## The parts
 
+The parts are grouped by where they sit in the case, one folder for each group in [`parts/`](parts/). Each part has its own folder with its files (3D model, drawing or STL, engraving files where the part is marked), a README and a changelog.
+The releases keep the order they were published in: in their tags and zips, all part folders of the case sets
+v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
+
+### Front
+
 | Part | Version | Qty | What | Material |
 |---|---|---|---|---|
-| [CASE-FP-8IN](parts/CASE-FP-8IN_v1.0.0-rc.5/README.md) | v1.0.0-rc.5 | 1 | Front panel for the 8-inch screen | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-SCLL-8IN](parts/CASE-SCLL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, left, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCLU-8IN](parts/CASE-SCLU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, left, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCRL-8IN](parts/CASE-SCRL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, right, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCRU-8IN](parts/CASE-SCRU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, right, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SWL-JACK](parts/CASE-SWL-JACK_v1.0.0-rc.3/README.md) | v1.0.0-rc.3 | 1 | Left side wall with the headset jack | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-JKB](parts/CASE-JKB_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Bush for the headset jack | POM-C (acetal), black, machined |
-| [CASE-SWR](parts/CASE-SWR_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Right side wall (cools the Power Board) | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-TP-BTNR](parts/CASE-TP-BTNR_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Lid with two buttons, front right | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-BT-P200](parts/CASE-BT-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Floor | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-CGF-P200](parts/CASE-CGF-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Front card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
-| [CASE-CGR-P200](parts/CASE-CGR-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Rear card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
-| [CASE-LBL-SLOTS](parts/CASE-LBL-SLOTS_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Slot labels (number and 12V) | Printed label film, matte white, black print |
-| [CASE-PED](parts/CASE-PED_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Cooling block | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-FTC-P200](parts/CASE-FTC-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the two light fibres | Nylon PA12, 3D printed (MJF), black |
-| [CASE-L3C](parts/CASE-L3C_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the light of input 3 | Nylon PA12, 3D printed (MJF), black |
-| [CASE-BP-DE9C-MP](parts/CASE-BP-DE9C-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.2 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-BP-DE9L-MP](parts/CASE-BP-DE9L-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.1 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-FP-8IN](parts/front/CASE-FP-8IN_v1.0.0-rc.5/README.md) | v1.0.0-rc.5 | 1 | Front panel for the 8-inch screen | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-SCLL-8IN](parts/front/CASE-SCLL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, left, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+| [CASE-SCLU-8IN](parts/front/CASE-SCLU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, left, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+| [CASE-SCRL-8IN](parts/front/CASE-SCRL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, right, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+| [CASE-SCRU-8IN](parts/front/CASE-SCRU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, right, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+
+### Sides
+
+| Part | Version | Qty | What | Material |
+|---|---|---|---|---|
+| [CASE-SWL-JACK](parts/sides/CASE-SWL-JACK_v1.0.0-rc.3/README.md) | v1.0.0-rc.3 | 1 | Left side wall with the headset jack | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-JKB](parts/sides/CASE-JKB_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Bush for the headset jack | POM-C (acetal), black, machined |
+| [CASE-SWR](parts/sides/CASE-SWR_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Right side wall (cools the Power Board) | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+
+### Top and bottom
+
+| Part | Version | Qty | What | Material |
+|---|---|---|---|---|
+| [CASE-TP-BTNR](parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Lid with two buttons, front right | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-BT-P200](parts/top-and-bottom/CASE-BT-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Floor | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+
+### Inside
+
+| Part | Version | Qty | What | Material |
+|---|---|---|---|---|
+| [CASE-CGF-P200](parts/inside/CASE-CGF-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Front card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
+| [CASE-CGR-P200](parts/inside/CASE-CGR-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Rear card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
+| [CASE-LBL-SLOTS](parts/inside/CASE-LBL-SLOTS_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Slot labels (number and 12V) | Printed label film, matte white, black print |
+| [CASE-PED](parts/inside/CASE-PED_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Cooling block | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-FTC-P200](parts/inside/CASE-FTC-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the two light fibres | Nylon PA12, 3D printed (MJF), black |
+| [CASE-L3C](parts/inside/CASE-L3C_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the light of input 3 | Nylon PA12, 3D printed (MJF), black |
+
+### Back
+
+| Part | Version | Qty | What | Material |
+|---|---|---|---|---|
+| [CASE-BP-DE9C-MP](parts/back/CASE-BP-DE9C-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.2 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+| [CASE-BP-DE9L-MP](parts/back/CASE-BP-DE9L-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.1 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
 
 You need one of each, with only one of the two back panels.
 

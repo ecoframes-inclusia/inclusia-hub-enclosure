@@ -7,6 +7,8 @@
 
 - The case moved from the `enclosure/` folder of [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) to this
   repository, with its three releases. The files of each set are unchanged; the NOTICE gives the new Source Location.
+- The part folders are grouped by where the parts sit in the case: `parts/front`, `parts/sides`,
+  `parts/top-and-bottom`, `parts/inside` and `parts/back`. The files in them are unchanged.
 
 ## Set v1.0.0-rc.3 (release candidate)
 
