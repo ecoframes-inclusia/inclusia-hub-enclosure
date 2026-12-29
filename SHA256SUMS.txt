@@ -77,7 +77,8 @@ a9fa57f4a1e7048f500581fcf3eaa68ec01fd8e694117133d1f366917f5249c5  parts/sides/CA
 9f290b5795e85bfaed3bcabd8f0a9bbab2057777156efdb380c94b8888031253  parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/CASE-TP-BTNR_v1.0.0-rc.1.step
 5db16feaf093689fbb0d56c1d3c1aae9c9b7ad91d354119e2e644414724c571c  parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/CHANGELOG.md
 b1f49c4be5c2ec8b8067deed9552542f4987b60e4f2a89b92f1e109a0bac69bf  parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/README.md
+d76c8e2b0b2dc0f9364bb42e52ec4f82f4c3fe62a584a52936aa6f70b3a86bfb  pictures/Inclusia_Hub_v1.0.0-rc.2_open_exploded_closed.jpg
 66c8855107eecd48d401169619a8cc2d20b92f8d64bd3946c49affa3b0fcd95f  pictures/case_8in_three_views.png
 3863c663a9f0094e7ae9fab14e61b3bb59ec7c14fc0c3296b66ad4820f997c06  PURCHASED_PARTS.md
-beb041aecdf121142f467632358246dcba6490c0604ee343102abdbc5a04622e  README.md
+71f1bf3fb724155c7601e169fc4b67ec7f2fe4fd343bd7f1edbc578b3b204bb2  README.md
 06ace00f1707ea57106862f45820efc88c3b9bdb8b8bd7294543aa838392f71b  SAFETY_AND_MOUNTING.md

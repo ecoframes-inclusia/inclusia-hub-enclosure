@@ -5,7 +5,9 @@
 
 **Status: release candidate.** Every fit and heat statement comes from the 3D model or from calculation. There are no measured values yet.
 
-![Three computer images made from the case's design files, not photographs: the open case with its boards and cards; an exploded view that names the front panel, the 8-inch screen, the base plate, the lid with two buttons, both side walls, the back panel and the Motherboard with cards; and the closed case from behind, with four antennas and two rows of round sockets.](pictures/case_8in_three_views.png)
+![Three views of the Inclusia Hub in a row. Left: the black case from behind without its back panel. Six green cards stand upright on the Motherboard, next to a beige fan. In front of the cards lies the smaller HALL Board. Middle: the parts of the Hub float apart, with labels for the S31 Cards, P4 Cards, Audio OUT Card, Audio IN Card, HALL Board, Motherboard and Power Board. Around them are the sloped front with the screen, the top cover with two round metal buttons, two side walls, the base plate, and the back panel with four antennas. Right: the closed case from behind, with four black antennas above twelve round metal audio sockets. Below them is a row of smaller connectors, with raised symbols under many of them.](pictures/Inclusia_Hub_v1.0.0-rc.2_open_exploded_closed.jpg)
+
+*The Inclusia Hub in the case set v1.0.0-rc.2, shown from its design files: open from behind, exploded view, and closed from behind. The open view leaves out the rear card guide, light fibres and cables. The exploded view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
 This is the metal case of the Inclusia Hub, a box that sends audio description, hearing-aid sound and subtitles to people in a cinema or theatre. It holds one Motherboard, one HALL Board, one Power Board, up to seven plug-in cards, an 8-inch touch screen and a fan. Any card fits in any slot.
 
@@ -35,6 +37,10 @@ The parts were drawn for Motherboard v1.0.0-rc.2. In v1.0.0-rc.3 only small part
 The parts are grouped by where they sit in the case, one folder for each group in [`parts/`](parts/). Each part has its own folder with its files (3D model, drawing or STL, engraving files where the part is marked), a README and a changelog.
 The releases keep the order they were published in: in their tags and zips, all part folders of the case sets
 v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
+
+![Three computer images made from the case's design files, not photographs: the open case with its boards and cards; an exploded view that names the front panel, the 8-inch screen, the base plate, the lid with two buttons, both side walls, the back panel and the Motherboard with cards; and the closed case from behind, with four antennas and two rows of round sockets.](pictures/case_8in_three_views.png)
+
+*The case parts with their names, shown from the design files.*
 
 ### Front
 
