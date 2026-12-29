@@ -12,7 +12,7 @@
 
 ## Screen and controls
 
-This table is for the 8-inch front. For the 7-inch flat front, see the next section.
+With the 7-inch flat front you need everything in this table except the 8-inch touch screen; the next section lists what to get instead.
 
 | Item | Quantity | Maker and part number | Use | Status |
 |---|---|---|---|---|
