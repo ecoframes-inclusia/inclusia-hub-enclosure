@@ -34,7 +34,7 @@ Directions: **front** = screen side. **Left** and **right** = seen from the fron
 - HALL Board: 4 spacers, 11 high, and 4 screws M2.5 x 6.
 - Fan spacers: nylon washers must be used at board position (13.5, 13.5); brass only at (96, 96).
 
-## Step 4. Front panel and screen
+## Step 4. Front panel and screen (8-inch front)
 
 - Fit the infrared receiver as in the README of CASE-FP-8IN.
 - The 4 printed clamps: M2.5 x 6 to the screen, M3 x 10 to the side walls, not longer.
@@ -42,6 +42,15 @@ Directions: **front** = screen side. **Left** and **right** = seen from the fron
 - Bonding lead between points 8 and 9: flat braid **in a sleeve**, **180 long** (estimated; the guide says 80). It runs from the floor up behind the screen. Screw at point 9: M3 x 5, not longer, with a toothed washer.
 - The lead of the infrared receiver runs past point 9: keep it out from under the ring and the screw.
 - OPEN: the run of the bonding lead next to the screen's cables, to be checked on a real unit. The sleeve must be whole: a bare braid can short the screen or a board.
+
+## Step 4 with the 7-inch flat front (instead of the step above)
+
+- Tape the screen in and fit the infrared receiver as in the README of CASE-FP-7IN-FLAT.
+- There are no screen clamps and no clamp screws.
+- **The screen's 5 V lead:** Plug this lead only into J602, never into J601; label it, and check + and - with a meter first.
+- Point 9 is the thread on the back of this panel, low on the left seen from the front: 35 from the left edge, 10 above the bottom edge.
+- Bonding lead between points 8 and 9: flat braid **in a sleeve**, about 40 long (estimated). Screw at point 9: M3 x 5, not longer, with a toothed washer.
+- OPEN: the run and the length of the screen's flat cable and 5 V lead.
 
 ## Step 5. Cards and leads
 

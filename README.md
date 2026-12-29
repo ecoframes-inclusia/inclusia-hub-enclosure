@@ -1,15 +1,15 @@
 <!-- SPDX-FileCopyrightText: 2026 EcoFrames non-profit organisation and contributors -->
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-# Inclusia Hub case, 8-inch screen: set v1.0.0-rc.3
+# Inclusia Hub case: set v1.0.0-rc.3 (8-inch screen), and a 7-inch flat front
 
 **Status: release candidate.** Every fit and heat statement comes from the 3D model or from calculation. There are no measured values yet.
 
 ![Three views of the Inclusia Hub in a row. Left: the black case from behind without its back panel. Six green cards stand upright on the Motherboard, next to a beige fan. In front of the cards lies the smaller HALL Board. Middle: the parts of the Hub float apart, with labels for the S31 Cards, P4 Cards, Audio OUT Card, Audio IN Card, HALL Board, Motherboard and Power Board. Around them are the sloped front with the screen, the top cover with two round metal buttons, two side walls, the base plate, and the back panel with four antennas. Right: the closed case from behind, with four black antennas above twelve round metal audio sockets. Below them is a row of smaller connectors, with raised symbols under many of them.](pictures/Inclusia_Hub_v1.0.0-rc.2_open_exploded_closed.jpg)
 
-*The Inclusia Hub in the case set v1.0.0-rc.2, shown from its design files: open from behind, exploded view, and closed from behind. The open view leaves out the rear card guide, light fibres and cables. The exploded view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
+*The Inclusia Hub in the case set v1.0.0-rc.2 with the 8-inch front, shown from its design files: open from behind, exploded view, and closed from behind. The open view leaves out the rear card guide, light fibres and cables. The exploded view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
-This is the metal case of the Inclusia Hub, a box that sends audio description, hearing-aid sound and subtitles to people in a cinema or theatre. It holds one Motherboard, one HALL Board, one Power Board, up to seven plug-in cards, an 8-inch touch screen and a fan. Any card fits in any slot.
+This is the metal case of the Inclusia Hub, a box that sends audio description, hearing-aid sound and subtitles to people in a cinema or theatre. It holds one Motherboard, one HALL Board, one Power Board, up to seven plug-in cards, a touch screen (8-inch, or 7-inch with the flat front) and a fan. Any card fits in any slot.
 
 ## This repository
 
@@ -18,7 +18,8 @@ This repository holds the case only. The boards, their documents and the test re
 [inclusia-hub-firmware](https://github.com/ecoframes-inclusia/inclusia-hub-firmware). Until 28 December 2026 the case was in the
 `enclosure/` folder of inclusia-hub-hardware. It moved here with its three releases, [enclosure-v1.0.0-rc.1](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/enclosure-v1.0.0-rc.1),
 [case-set-8in-v1.0.0-rc.2](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.2) and [case-set-8in-v1.0.0-rc.3](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.3); the
-files of each set are unchanged.
+files of each set are unchanged. The 7-inch flat front has its own release,
+[case-front-7in-flat-v1.0.0-rc.1](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-front-7in-flat-v1.0.0-rc.1).
 
 Questions about the case go to the [Discussions of the organisation](https://github.com/orgs/ecoframes-inclusia/discussions),
 which all its repositories share.
@@ -30,6 +31,11 @@ which all its repositories share.
 | Motherboard v1.0.0-rc.2 or v1.0.0-rc.3 with **HALL Board v1.0.0-rc.2** | CASE-BP-DE9C-MP | the same |
 | Motherboard v1.0.0-rc.2 or v1.0.0-rc.3 with **HALL Board v1.0.0-rc.1** | CASE-BP-DE9L-MP | the same |
 
+| Your screen | Front parts |
+|---|---|
+| 8-inch, Waveshare 8-DSI-TOUCH-A | CASE-FP-8IN and its four screen clamps (in set v1.0.0-rc.3) |
+| 7-inch, Waveshare 7inch DSI LCD (H) | CASE-FP-7IN-FLAT alone, the screen taped in (its own release) |
+
 The parts were drawn for Motherboard v1.0.0-rc.2. In v1.0.0-rc.3 only small parts moved, none added or taller, so it fits the same way (calculated from the board files).
 
 ## The parts
@@ -40,7 +46,7 @@ v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 
 ![The Inclusia Hub taken apart. At the top, the lid with two round metal buttons. On the right, the back panel with four antennas and twelve round audio sockets. In the middle, six green cards stand in a row above the Motherboard and its black card guide, with the small HALL Board, a beige fan and the Power Board beside them. At the front left, the sloped front with the 8-inch screen. Under the Motherboard, the base plate. At the far left and far right, the two side walls.](pictures/Inclusia_Hub_v1.0.0-rc.2_exploded.jpg)
 
-*The Hub taken apart, shown from its design files (case set v1.0.0-rc.2). The view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
+*The Hub taken apart, shown from its design files (case set v1.0.0-rc.2, with the 8-inch front). The view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
 ### Front, 8-inch screen (Waveshare 8-DSI-TOUCH-A)
 
@@ -51,6 +57,14 @@ v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 | [CASE-SCLU-8IN](parts/front/CASE-SCLU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, left, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
 | [CASE-SCRL-8IN](parts/front/CASE-SCRL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, right, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
 | [CASE-SCRU-8IN](parts/front/CASE-SCRU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, right, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+
+### Front, 7-inch screen (Waveshare 7inch DSI LCD (H))
+
+Instead of the five parts above.
+
+| Part | Version | Qty | What | Material |
+|---|---|---|---|---|
+| [CASE-FP-7IN-FLAT](parts/front/CASE-FP-7IN-FLAT_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Front panel for the 7-inch screen, flat | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
 
 ### Sides
 
@@ -85,7 +99,7 @@ v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 | [CASE-BP-DE9C-MP](parts/back/CASE-BP-DE9C-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.2 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
 | [CASE-BP-DE9L-MP](parts/back/CASE-BP-DE9L-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.1 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
 
-You need one of each, with only one of the two back panels.
+A case takes one front (8-inch or 7-inch) and one of the two back panels; of every other part you need one.
 
 ## Documents
 

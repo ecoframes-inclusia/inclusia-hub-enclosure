@@ -5,6 +5,8 @@
 
 ## Unreleased
 
+- New: a 7-inch flat front, CASE-FP-7IN-FLAT v1.0.0-rc.1, for the Waveshare 7inch DSI LCD (H), in its own release.
+  Set v1.0.0-rc.3 is unchanged.
 - The case moved from the `enclosure/` folder of [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) to this
   repository, with its three releases. The files of each set are unchanged; the NOTICE gives the new Source Location.
 - The part folders are grouped by where the parts sit in the case: `parts/front`, `parts/sides`,

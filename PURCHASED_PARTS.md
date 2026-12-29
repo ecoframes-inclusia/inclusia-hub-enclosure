@@ -1,7 +1,7 @@
 <!-- SPDX-FileCopyrightText: 2026 EcoFrames non-profit organisation and contributors -->
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-# Purchased parts for one box (8-inch screen)
+# Purchased parts for one box
 
 **Status: release candidate.** This list comes from the 3D model and from calculation. The whole set has not been assembled yet.
 
@@ -12,6 +12,8 @@
 
 ## Screen and controls
 
+This table is for the 8-inch front. For the 7-inch flat front, see the next section.
+
 | Item | Quantity | Maker and part number | Use | Status |
 |---|---|---|---|---|
 | Touch screen, 8 inch, DSI | 1 | [Waveshare 8-DSI-TOUCH-A](https://www.waveshare.com/product/8-dsi-touch-a.htm) | front panel | chosen |
@@ -21,6 +23,19 @@
 | Lead, 3 wires, 200 mm, JST XH plug (3 pins) | 1 | any | infrared receiver to J604 on the P4 Card | OPEN: check the length with your card places |
 | Polyimide tape | 1 small roll | any | screen glass edge, bonding point 1, rear guide screw heads | chosen |
 | Neutral-cure silicone or UV-curing acrylic | 2 dots | any | holds the receiver; no superglue | chosen |
+
+## With the 7-inch front (CASE-FP-7IN-FLAT)
+
+Instead of the 8-inch screen. The four screen clamps and their 8 screws are not used. The infrared receiver, its lead
+and the silicone are the same as above.
+
+| Item | Quantity | Maker and part number | Use | Status |
+|---|---|---|---|---|
+| Touch screen, 7 inch, DSI | 1 | [Waveshare 7inch DSI LCD (H)](https://www.waveshare.com/7inch-dsi-lcd-h.htm) | front panel | chosen; measure glass, body and tape before the panel is made |
+| Adhesive tape for the glass rim, for refitting | 1 set | any that matches the screen's own tape | holds the screen | OPEN: type, width, thickness (about 0.3, estimated) |
+| DSI ribbon cable, 22 pins, 0.5 mm pitch | 1 + 1 spare (contacts on the same side, and on opposite sides) | any | screen to J603 on the P4 Card | OPEN: length; check the socket on your screen |
+| Lead, 2 wires, 26 AWG or thicker, JST XH plug (2 pins), to the screen's power plug | 1 | any | 5 V from J602 on the P4 Card | about 200 mm; check the plug on your screen. Plug this lead only into J602, never into J601; label it, and check + and - with a meter first. |
+| Flat braid 6 mm wide or more, in a sleeve, M3 rings (8.0 wide or less), 40 mm, instead of the 180 mm one | 1 + 1 spare | any | points 8-9 | length estimated |
 
 ## Back panel
 
