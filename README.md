@@ -18,6 +18,9 @@ This repository holds the case only. The boards, their documents and the test re
 [case-set-8in-v1.0.0-rc.2](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.2) and [case-set-8in-v1.0.0-rc.3](https://github.com/ecoframes-inclusia/inclusia-hub-enclosure/releases/tag/case-set-8in-v1.0.0-rc.3); the
 files of each set are unchanged.
 
+Questions about the case go to the [Discussions of the organisation](https://github.com/orgs/ecoframes-inclusia/discussions),
+which all its repositories share.
+
 ## Which parts you need
 
 | Your boards | Back panel | All other parts |
