@@ -48,56 +48,69 @@ v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 
 *The Hub taken apart, shown from its design files (case set v1.0.0-rc.2, with the 8-inch front). The view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
+In the tables below, the pictures show each part turning, one turn in about 8 seconds. If your system asks for reduced
+motion, you see a still picture instead. The slot labels are always a still picture; it opens their drawing. Click any
+other picture to turn and zoom the part yourself in GitHub's 3D viewer. The pictures and 3D views are made from the
+parts' STEP files: they are computer images, not photographs, colour and finish are approximate, and each part is scaled
+to fill its picture. A printed part opens its own STL file; the other parts open a copy for viewing in
+[`pictures/3d-view/`](pictures/3d-view/). To make a part, use the files in its own folder.
+
 ### Front, 8-inch screen (Waveshare 8-DSI-TOUCH-A)
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-FP-8IN](parts/front/CASE-FP-8IN_v1.0.0-rc.5/README.md) | v1.0.0-rc.5 | 1 | Front panel for the 8-inch screen | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-SCLL-8IN](parts/front/CASE-SCLL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, left, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCLU-8IN](parts/front/CASE-SCLU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, left, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCRL-8IN](parts/front/CASE-SCRL-8IN_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Screen clamp, right, bottom (seen from the front) | Nylon PA12, 3D printed (MJF), black |
-| [CASE-SCRU-8IN](parts/front/CASE-SCRU-8IN_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Screen clamp, right, top (seen from the front) | Nylon PA12, 3D printed (MJF), black |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-FP-8IN_v1.0.0-rc.5_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-FP-8IN_v1.0.0-rc.5.jpg"><img src="pictures/parts/CASE-FP-8IN_v1.0.0-rc.5.gif" width="120" alt="CASE-FP-8IN, front panel for the 8-inch screen: a black wedge-shaped aluminium frame, 230 by 136 mm, with a large window for the screen. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-FP-8IN_v1.0.0-rc.5/README.md">CASE-FP-8IN</a></td><td>v1.0.0-rc.5</td><td>1</td><td>Front panel for the 8-inch screen</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+<tr><td><a href="parts/front/CASE-SCLL-8IN_v1.0.0-rc.2/CASE-SCLL-8IN_v1.0.0-rc.2.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SCLL-8IN_v1.0.0-rc.2.jpg"><img src="pictures/parts/CASE-SCLL-8IN_v1.0.0-rc.2.gif" width="120" alt="CASE-SCLL-8IN, screen clamp, left, bottom: a small black printed bracket with a thin tab and a thicker foot, each with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-SCLL-8IN_v1.0.0-rc.2/README.md">CASE-SCLL-8IN</a></td><td>v1.0.0-rc.2</td><td>1</td><td>Screen clamp, left, bottom (seen from the front)</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+<tr><td><a href="parts/front/CASE-SCLU-8IN_v1.0.0-rc.1/CASE-SCLU-8IN_v1.0.0-rc.1.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SCLU-8IN_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-SCLU-8IN_v1.0.0-rc.1.gif" width="120" alt="CASE-SCLU-8IN, screen clamp, left, top: a small black printed bracket with a thin tab and a thicker foot, each with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-SCLU-8IN_v1.0.0-rc.1/README.md">CASE-SCLU-8IN</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Screen clamp, left, top (seen from the front)</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+<tr><td><a href="parts/front/CASE-SCRL-8IN_v1.0.0-rc.2/CASE-SCRL-8IN_v1.0.0-rc.2.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SCRL-8IN_v1.0.0-rc.2.jpg"><img src="pictures/parts/CASE-SCRL-8IN_v1.0.0-rc.2.gif" width="120" alt="CASE-SCRL-8IN, screen clamp, right, bottom: a small black printed bracket with a thin tab and a thicker foot, each with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-SCRL-8IN_v1.0.0-rc.2/README.md">CASE-SCRL-8IN</a></td><td>v1.0.0-rc.2</td><td>1</td><td>Screen clamp, right, bottom (seen from the front)</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+<tr><td><a href="parts/front/CASE-SCRU-8IN_v1.0.0-rc.1/CASE-SCRU-8IN_v1.0.0-rc.1.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SCRU-8IN_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-SCRU-8IN_v1.0.0-rc.1.gif" width="120" alt="CASE-SCRU-8IN, screen clamp, right, top: a small black printed bracket with a thin tab and a thicker foot, each with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-SCRU-8IN_v1.0.0-rc.1/README.md">CASE-SCRU-8IN</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Screen clamp, right, top (seen from the front)</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+</table>
 
 ### Front, 7-inch screen (Waveshare 7inch DSI LCD (H))
 
 Instead of the five parts above.
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-FP-7IN-FLAT](parts/front/CASE-FP-7IN-FLAT_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Front panel for the 7-inch screen, flat | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-FP-7IN-FLAT_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-FP-7IN-FLAT_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-FP-7IN-FLAT_v1.0.0-rc.1.gif" width="120" alt="CASE-FP-7IN-FLAT, front panel for the 7-inch screen: a flat black aluminium plate, 230 by 136 mm, with a large window for the screen. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/front/CASE-FP-7IN-FLAT_v1.0.0-rc.1/README.md">CASE-FP-7IN-FLAT</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Front panel for the 7-inch screen, flat</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+</table>
 
 ### Sides
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-SWL-JACK](parts/sides/CASE-SWL-JACK_v1.0.0-rc.3/README.md) | v1.0.0-rc.3 | 1 | Left side wall with the headset jack | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-JKB](parts/sides/CASE-JKB_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Bush for the headset jack | POM-C (acetal), black, machined |
-| [CASE-SWR](parts/sides/CASE-SWR_v1.0.0-rc.2/README.md) | v1.0.0-rc.2 | 1 | Right side wall (cools the Power Board) | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-SWL-JACK_v1.0.0-rc.3_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SWL-JACK_v1.0.0-rc.3.jpg"><img src="pictures/parts/CASE-SWL-JACK_v1.0.0-rc.3.gif" width="120" alt="CASE-SWL-JACK, left side wall: a black aluminium wall, 138 by 136 mm, with rounded outer edges, grooves on the inside and a hole for the headset jack. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/sides/CASE-SWL-JACK_v1.0.0-rc.3/README.md">CASE-SWL-JACK</a></td><td>v1.0.0-rc.3</td><td>1</td><td>Left side wall with the headset jack</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-JKB_v1.0.0-rc.2_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-JKB_v1.0.0-rc.2.jpg"><img src="pictures/parts/CASE-JKB_v1.0.0-rc.2.gif" width="120" alt="CASE-JKB, bush for the headset jack: a small black plastic part, a round tube on an oval flange with two screw holes. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/sides/CASE-JKB_v1.0.0-rc.2/README.md">CASE-JKB</a></td><td>v1.0.0-rc.2</td><td>1</td><td>Bush for the headset jack</td><td>POM-C (acetal), black, machined</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-SWR_v1.0.0-rc.2_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-SWR_v1.0.0-rc.2.jpg"><img src="pictures/parts/CASE-SWR_v1.0.0-rc.2.gif" width="120" alt="CASE-SWR, right side wall: a black aluminium wall, 138 by 136 mm, with rounded outer edges, grooves on the inside and cooling slots on the outside in the shape of a sound wave. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/sides/CASE-SWR_v1.0.0-rc.2/README.md">CASE-SWR</a></td><td>v1.0.0-rc.2</td><td>1</td><td>Right side wall (cools the Power Board)</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+</table>
 
 ### Top and bottom
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-TP-BTNR](parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Lid with two buttons, front right | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-BT-P200](parts/top-and-bottom/CASE-BT-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Floor | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-TP-BTNR_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-TP-BTNR_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-TP-BTNR_v1.0.0-rc.1.gif" width="120" alt="CASE-TP-BTNR, lid: a thin black aluminium plate, 214 by 138 mm, with two round holes for the push buttons. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/top-and-bottom/CASE-TP-BTNR_v1.0.0-rc.1/README.md">CASE-TP-BTNR</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Lid with two buttons, front right</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-BT-P200_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-BT-P200_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-BT-P200_v1.0.0-rc.1.gif" width="120" alt="CASE-BT-P200, floor: a thin black aluminium plate, 214 by 138 mm, with many small screw holes and two groups of slots. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/top-and-bottom/CASE-BT-P200_v1.0.0-rc.1/README.md">CASE-BT-P200</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Floor</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+</table>
 
 ### Inside
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-CGF-P200](parts/inside/CASE-CGF-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Front card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
-| [CASE-CGR-P200](parts/inside/CASE-CGR-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Rear card guide | Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating) |
-| [CASE-LBL-SLOTS](parts/inside/CASE-LBL-SLOTS_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Slot labels (number and 12V) | Printed label film, matte white, black print |
-| [CASE-PED](parts/inside/CASE-PED_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Cooling block | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-FTC-P200](parts/inside/CASE-FTC-P200_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the two light fibres | Nylon PA12, 3D printed (MJF), black |
-| [CASE-L3C](parts/inside/CASE-L3C_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Clip for the light of input 3 | Nylon PA12, 3D printed (MJF), black |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-CGF-P200_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-CGF-P200_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-CGF-P200_v1.0.0-rc.1.gif" width="120" alt="CASE-CGF-P200, front card guide: a dark aluminium comb, 149 mm long, with seven grooves for the cards. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/inside/CASE-CGF-P200_v1.0.0-rc.1/README.md">CASE-CGF-P200</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Front card guide</td><td>Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating)</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-CGR-P200_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-CGR-P200_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-CGR-P200_v1.0.0-rc.1.gif" width="120" alt="CASE-CGR-P200, rear card guide: a dark aluminium comb, 149 mm long, with seven grooves for the cards and a tall upright strip at one end with two screw holes. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/inside/CASE-CGR-P200_v1.0.0-rc.1/README.md">CASE-CGR-P200</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Rear card guide</td><td>Aluminium 6061-T6, CNC machined, hard anodised type III (electrically insulating)</td></tr>
+<tr><td><a href="parts/inside/CASE-LBL-SLOTS_v1.0.0-rc.1/CASE-LBL-SLOTS_v1.0.0-rc.1.pdf"><img src="pictures/parts/CASE-LBL-SLOTS_v1.0.0-rc.1.png" width="120" alt="CASE-LBL-SLOTS, slot labels: small white labels, each with a slot number and 12V; the picture shows the labels for slots 1 and 2, from its drawing. Opens the drawing (PDF)."></a></td><td><a href="parts/inside/CASE-LBL-SLOTS_v1.0.0-rc.1/README.md">CASE-LBL-SLOTS</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Slot labels (number and 12V)</td><td>Printed label film, matte white, black print</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-PED_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-PED_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-PED_v1.0.0-rc.1.gif" width="120" alt="CASE-PED, cooling block: a small black aluminium block, 27 by 27 mm, with two thin ears, each with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/inside/CASE-PED_v1.0.0-rc.1/README.md">CASE-PED</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Cooling block</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+<tr><td><a href="parts/inside/CASE-FTC-P200_v1.0.0-rc.1/CASE-FTC-P200_v1.0.0-rc.1.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-FTC-P200_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-FTC-P200_v1.0.0-rc.1.gif" width="120" alt="CASE-FTC-P200, clip for the two light fibres: a small black printed block with two tilted holes and two screw holes. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/inside/CASE-FTC-P200_v1.0.0-rc.1/README.md">CASE-FTC-P200</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Clip for the two light fibres</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+<tr><td><a href="parts/inside/CASE-L3C_v1.0.0-rc.1/CASE-L3C_v1.0.0-rc.1.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-L3C_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-L3C_v1.0.0-rc.1.gif" width="120" alt="CASE-L3C, clip for the light of input 3: a tiny black printed bracket with one screw hole. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/inside/CASE-L3C_v1.0.0-rc.1/README.md">CASE-L3C</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Clip for the light of input 3</td><td>Nylon PA12, 3D printed (MJF), black</td></tr>
+</table>
 
 ### Back
 
-| Part | Version | Qty | What | Material |
-|---|---|---|---|---|
-| [CASE-BP-DE9C-MP](parts/back/CASE-BP-DE9C-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.2 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
-| [CASE-BP-DE9L-MP](parts/back/CASE-BP-DE9L-MP_v1.0.0-rc.1/README.md) | v1.0.0-rc.1 | 1 | Back panel for HALL Board v1.0.0-rc.1 | Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised |
+<table>
+<tr><th width="130">3D view</th><th>Part</th><th>Version</th><th>Qty</th><th>What</th><th>Material</th></tr>
+<tr><td><a href="pictures/3d-view/CASE-BP-DE9C-MP_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-BP-DE9C-MP_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-BP-DE9C-MP_v1.0.0-rc.1.gif" width="120" alt="CASE-BP-DE9C-MP, back panel for HALL Board v1.0.0-rc.2: a black aluminium plate, 230 by 136 mm, with twelve round holes for the audio sockets and smaller openings for the other sockets. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/back/CASE-BP-DE9C-MP_v1.0.0-rc.1/README.md">CASE-BP-DE9C-MP</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Back panel for HALL Board v1.0.0-rc.2</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+<tr><td><a href="pictures/3d-view/CASE-BP-DE9L-MP_v1.0.0-rc.1_view.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="pictures/parts/CASE-BP-DE9L-MP_v1.0.0-rc.1.jpg"><img src="pictures/parts/CASE-BP-DE9L-MP_v1.0.0-rc.1.gif" width="120" alt="CASE-BP-DE9L-MP, back panel for HALL Board v1.0.0-rc.1: a black aluminium plate, 230 by 136 mm, with twelve round holes for the audio sockets and smaller openings for the other sockets. Opens the part in the 3D viewer."></picture></a></td><td><a href="parts/back/CASE-BP-DE9L-MP_v1.0.0-rc.1/README.md">CASE-BP-DE9L-MP</a></td><td>v1.0.0-rc.1</td><td>1</td><td>Back panel for HALL Board v1.0.0-rc.1</td><td>Aluminium 6061-T6, CNC machined, bead blasted, black matte anodised</td></tr>
+</table>
 
 A case takes one front (8-inch or 7-inch) and one of the two back panels; of every other part you need one.
 

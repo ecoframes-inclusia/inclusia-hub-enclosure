@@ -5,6 +5,9 @@
 
 ## Unreleased
 
+- README: in the parts tables, a turning picture of every part, made from its STEP file; a click opens the part in
+  GitHub's 3D viewer. Parts without an STL file of their own open a copy for viewing in `pictures/3d-view/`. The slot
+  labels have no 3D model: their picture shows the labels and opens the drawing. The part files are unchanged.
 - New: a 7-inch flat front, CASE-FP-7IN-FLAT v1.0.0-rc.1, for the Waveshare 7inch DSI LCD (H), in its own release.
   Set v1.0.0-rc.3 is unchanged.
 - The case moved from the `enclosure/` folder of [inclusia-hub-hardware](https://github.com/ecoframes-inclusia/inclusia-hub-hardware) to this
