@@ -42,7 +42,7 @@ v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 
 *The Hub taken apart, shown from its design files (case set v1.0.0-rc.2). The view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
-### Front
+### Front, 8-inch screen (Waveshare 8-DSI-TOUCH-A)
 
 | Part | Version | Qty | What | Material |
 |---|---|---|---|---|

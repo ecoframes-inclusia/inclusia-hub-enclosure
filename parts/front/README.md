@@ -1,7 +1,7 @@
 <!-- SPDX-FileCopyrightText: 2026 EcoFrames non-profit organisation and contributors -->
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-# Front
+# Front, 8-inch screen (Waveshare 8-DSI-TOUCH-A)
 
 The parts in this group: the front panel with the 8-inch screen, and the four clamps that hold the screen. Each part has its own folder with its files, a README and a
 changelog. The whole list is in the [README](../../README.md#the-parts) of this repository.
