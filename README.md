@@ -38,9 +38,9 @@ The parts are grouped by where they sit in the case, one folder for each group i
 The releases keep the order they were published in: in their tags and zips, all part folders of the case sets
 v1.0.0-rc.2 and v1.0.0-rc.3 sit directly in `parts/`, without the groups.
 
-![Three computer images made from the case's design files, not photographs: the open case with its boards and cards; an exploded view that names the front panel, the 8-inch screen, the base plate, the lid with two buttons, both side walls, the back panel and the Motherboard with cards; and the closed case from behind, with four antennas and two rows of round sockets.](pictures/case_8in_three_views.png)
+![The Inclusia Hub taken apart. At the top, the lid with two round metal buttons. On the right, the back panel with four antennas and twelve round audio sockets. In the middle, six green cards stand in a row above the Motherboard and its black card guide, with the small HALL Board, a beige fan and the Power Board beside them. At the front left, the sloped front with the 8-inch screen. Under the Motherboard, the base plate. At the far left and far right, the two side walls.](pictures/Inclusia_Hub_v1.0.0-rc.2_exploded.jpg)
 
-*The case parts with their names, shown from the design files.*
+*The Hub taken apart, shown from its design files (case set v1.0.0-rc.2). The view leaves out rods, nuts, light fibres, small spacers and cables. The screen shows example content.*
 
 ### Front
 
